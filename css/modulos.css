@@ -1,4 +1,4 @@
-/* MentoraHub — Painel de Transparência + Carrossel Palco Cockpit */
+/* MentoraHub — Painel de Transparência + Carrossel Palco + Apps (Design Tokens Unificados) */
 .metrics-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
@@ -7,22 +7,23 @@
 }
 
 .metric-card {
-  background: linear-gradient(145deg, #071320 0%, #0F2740 100%);
+  background: radial-gradient(circle at top right, #1c3c5b 0%, var(--navy) 58%, var(--navy-deep) 100%);
   border: 1px solid rgba(52, 211, 153, 0.3);
   border-top: 4px solid #10B981;
   border-radius: 16px;
   padding: 24px 18px;
   color: #FFFFFF;
-  box-shadow: 0 14px 32px rgba(7, 19, 32, 0.22);
+  box-shadow: 0 14px 32px rgba(9, 24, 42, 0.22);
 }
 
 .metric-number {
   font-size: 2.3rem;
-  font-weight: 900;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
   color: #34D399;
   line-height: 1.05;
   display: inline-block;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01em;
 }
 
 .metric-unit {
@@ -44,37 +45,44 @@
 .audit-notice {
   margin-top: 14px;
   font-size: 0.82rem;
-  color: #475569;
+  color: #aebdca;
   text-align: center;
 }
 
 .community-subtitle {
   margin: 42px 0 16px;
   font-size: 1.35rem;
-  font-weight: 900;
-  color: #0B1F33;
+  font-weight: 800;
+  color: var(--navy);
   text-align: center;
   letter-spacing: -0.02em;
 }
 
-/* Carrossel Palco (Estética Cockpit GridMaster) */
+/* Carrossel Palco */
 .mh-stage {
   max-width: 780px;
   margin: 0 auto 30px;
   position: relative;
 }
 
+.mh-stage:focus-visible,
+.mh-nav-btn:focus-visible,
+.mh-btn-linkedin:focus-visible,
+.mh-app-btn:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
 .mh-carousel-viewport {
   overflow: hidden;
   border-radius: 22px;
-  background: radial-gradient(circle at top right, #163A5F 0%, #0B1F33 55%, #071320 100%);
-  border: 1px solid rgba(244, 162, 97, 0.35);
-  box-shadow: 0 22px 48px rgba(7, 19, 32, 0.28);
+  background: radial-gradient(circle at top right, #1c3c5b 0%, var(--navy) 58%, var(--navy-deep) 100%);
+  border: 1px solid rgba(233, 173, 88, 0.35);
+  box-shadow: 0 22px 48px rgba(9, 24, 42, 0.28);
   position: relative;
   touch-action: pan-y;
 }
 
-/* Barra de progresso dourada no topo */
 .mh-progress-bar {
   height: 4px;
   width: 100%;
@@ -84,7 +92,7 @@
 .mh-progress-fill {
   height: 100%;
   width: 0%;
-  background: linear-gradient(90deg, #10B981 0%, #f4a261 100%);
+  background: linear-gradient(90deg, #10B981 0%, var(--gold) 100%);
   transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -107,18 +115,17 @@
 .mh-quote-mark {
   font-size: 4rem;
   line-height: 0.7;
-  color: rgba(244, 162, 97, 0.28);
+  color: rgba(233, 173, 88, 0.28);
   font-family: Georgia, serif;
   margin-bottom: 6px;
   user-select: none;
 }
 
-/* Foto com halo dourado */
 .mh-avatar-ring {
   padding: 4px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #f4a261 0%, #10B981 100%);
-  box-shadow: 0 0 28px rgba(244, 162, 97, 0.28);
+  background: linear-gradient(135deg, var(--gold) 0%, #10B981 100%);
+  box-shadow: 0 0 28px rgba(233, 173, 88, 0.28);
   margin-bottom: 18px;
 }
 
@@ -129,23 +136,23 @@
   border-radius: 50%;
   object-fit: cover;
   display: block;
-  border: 3px solid #0B1F33;
+  border: 3px solid var(--navy);
 }
 
 .mh-teacher-avatar {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #0F2740;
-  color: #f4a261;
+  background: var(--navy-deep);
+  color: var(--gold);
   font-size: 2rem;
-  font-weight: 900;
+  font-weight: 800;
   letter-spacing: 0.04em;
 }
 
 .mh-teacher-name {
   font-size: 1.5rem;
-  font-weight: 900;
+  font-weight: 800;
   color: #FFFFFF;
   margin: 0 0 6px;
   letter-spacing: -0.02em;
@@ -190,13 +197,12 @@
 }
 
 .mh-btn-linkedin:hover {
-  background: #f4a261;
-  color: #071320;
-  border-color: #f4a261;
+  background: var(--gold);
+  color: var(--navy-deep);
+  border-color: var(--gold);
   transform: translateY(-2px);
 }
 
-/* Controles inferiores */
 .mh-controls {
   display: flex;
   align-items: center;
@@ -206,9 +212,9 @@
 }
 
 .mh-nav-btn {
-  background: #0B1F33;
+  background: var(--navy);
   color: #FFFFFF;
-  border: 1px solid rgba(244, 162, 97, 0.4);
+  border: 1px solid rgba(233, 173, 88, 0.4);
   width: 46px;
   height: 46px;
   border-radius: 50%;
@@ -219,20 +225,20 @@
   align-items: center;
   justify-content: center;
   transition: all 0.2s ease;
-  box-shadow: 0 6px 16px rgba(11, 31, 51, 0.16);
+  box-shadow: 0 6px 16px rgba(9, 24, 42, 0.16);
 }
 
 .mh-nav-btn:hover {
-  background: #f4a261;
-  color: #071320;
-  border-color: #f4a261;
+  background: var(--gold);
+  color: var(--navy-deep);
+  border-color: var(--gold);
   transform: scale(1.06);
 }
 
 .mh-carousel-counter {
   font-size: 0.88rem;
   font-weight: 800;
-  color: #0B1F33;
+  color: var(--navy);
   background: #FFFFFF;
   border: 1px solid #CBD5E1;
   padding: 6px 14px;
@@ -257,14 +263,14 @@
 }
 
 .mh-app-card {
-  background: radial-gradient(circle at top right, #163A5F 0%, #0B1F33 60%, #071320 100%);
+  background: radial-gradient(circle at top right, #1c3c5b 0%, var(--navy) 58%, var(--navy-deep) 100%);
   border-radius: 20px;
   padding: 28px 24px;
   color: #FFFFFF;
   display: flex;
   flex-direction: column;
   gap: 14px;
-  box-shadow: 0 18px 38px rgba(7, 19, 32, 0.22);
+  box-shadow: 0 18px 38px rgba(9, 24, 42, 0.22);
   border: 1px solid rgba(255, 255, 255, 0.14);
 }
 
@@ -273,7 +279,7 @@
 }
 
 .mh-app-palavra {
-  border-top: 4px solid #F4A261;
+  border-top: 4px solid var(--gold);
 }
 
 .mh-app-badge {
@@ -290,14 +296,14 @@
 }
 
 .mh-app-palavra .mh-app-badge {
-  background: rgba(244, 162, 97, 0.16);
-  color: #F4A261;
-  border-color: rgba(244, 162, 97, 0.4);
+  background: rgba(233, 173, 88, 0.16);
+  color: var(--gold-light);
+  border-color: rgba(233, 173, 88, 0.4);
 }
 
 .mh-app-card h3 {
   font-size: 1.45rem;
-  font-weight: 900;
+  font-weight: 800;
   margin: 0;
   color: #FFFFFF;
 }
@@ -348,28 +354,13 @@
 }
 
 .mh-app-btn-gold {
-  background: #F4A261;
-  color: #071320;
+  background: var(--gold);
+  color: var(--navy-deep);
 }
 
 .mh-app-btn:hover {
   transform: translateY(-2px);
   opacity: 0.95;
-}
-
-/* Polimento Técnico de Design & Acessibilidade */
-.metric-number {
-  font-weight: 800;
-  font-variant-numeric: tabular-nums;
-  letter-spacing: -0.01em;
-}
-
-.mh-stage:focus-visible,
-.mh-nav-btn:focus-visible,
-.mh-btn-linkedin:focus-visible,
-.mh-app-btn:focus-visible {
-  outline: 3px solid #F4A261;
-  outline-offset: 3px;
 }
 
 @media (max-width: 600px) {
@@ -395,56 +386,5 @@
   .mh-btn-linkedin,
   .mh-app-btn {
     transition: none;
-  }
-}
-/* Harmonização com assets/css/styles.css */
-.metric-card,
-.mh-carousel-viewport,
-.mh-app-card {
-  background: radial-gradient(circle at top right, #1c3c5b 0%, var(--navy) 58%, var(--navy-deep) 100%);
-  border-color: rgba(233, 173, 88, 0.35);
-}
-
-.metric-number {
-  font-weight: 800;
-  font-variant-numeric: tabular-nums;
-  letter-spacing: -0.01em;
-}
-
-.audit-notice {
-  color: #aebdca;
-}
-
-.mh-app-palavra {
-  border-top-color: var(--gold);
-}
-
-.mh-app-palavra .mh-app-badge {
-  color: var(--gold-light);
-  border-color: rgba(233, 173, 88, 0.4);
-  background: rgba(233, 173, 88, 0.14);
-}
-
-.mh-app-btn-gold {
-  background: var(--gold);
-  color: var(--navy-deep);
-}
-
-.mh-nav-btn {
-  background: var(--navy);
-  border-color: rgba(233, 173, 88, 0.4);
-}
-
-.mh-nav-btn:hover,
-.mh-btn-linkedin:hover {
-  background: var(--gold);
-  color: var(--navy-deep);
-  border-color: var(--gold);
-}
-
-@media (max-width: 600px) {
-  .mh-app-btn {
-    width: 100%;
-    justify-content: center;
   }
 }
