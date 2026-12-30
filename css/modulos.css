@@ -1,4 +1,4 @@
-/* Visual Moderno MentoraHub — Painel de Transparência + Comunidade */
+/* MentoraHub — Painel de Transparência + Carrossel Palco Cockpit */
 .metrics-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
@@ -7,21 +7,22 @@
 }
 
 .metric-card {
-  background: linear-gradient(145deg, #0B1F33 0%, #102A43 100%);
-  border: 1px solid rgba(52, 211, 153, 0.28);
+  background: linear-gradient(145deg, #071320 0%, #0F2740 100%);
+  border: 1px solid rgba(52, 211, 153, 0.3);
   border-top: 4px solid #10B981;
   border-radius: 16px;
   padding: 24px 18px;
   color: #FFFFFF;
-  box-shadow: 0 12px 28px rgba(11, 31, 51, 0.16);
+  box-shadow: 0 14px 32px rgba(7, 19, 32, 0.22);
 }
 
 .metric-number {
-  font-size: 2.2rem;
+  font-size: 2.3rem;
   font-weight: 900;
   color: #34D399;
-  line-height: 1.1;
+  line-height: 1.05;
   display: inline-block;
+  letter-spacing: -0.02em;
 }
 
 .metric-unit {
@@ -36,7 +37,7 @@
   font-size: 0.78rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.08em;
   color: #E2E8F0;
 }
 
@@ -47,70 +48,202 @@
   text-align: center;
 }
 
-/* Grid de Cards da Comunidade (Professores e Alunos) */
-#mh-professores,
-#mh-alunos {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+.community-subtitle {
+  margin: 42px 0 16px;
+  font-size: 1.35rem;
+  font-weight: 900;
+  color: #0B1F33;
+  text-align: center;
+  letter-spacing: -0.02em;
+}
+
+/* Carrossel Palco (Estética Cockpit GridMaster) */
+.mh-stage {
+  max-width: 780px;
+  margin: 0 auto 30px;
+  position: relative;
+}
+
+.mh-carousel-viewport {
+  overflow: hidden;
+  border-radius: 22px;
+  background: radial-gradient(circle at top right, #163A5F 0%, #0B1F33 55%, #071320 100%);
+  border: 1px solid rgba(244, 162, 97, 0.35);
+  box-shadow: 0 22px 48px rgba(7, 19, 32, 0.28);
+  position: relative;
+  touch-action: pan-y;
+}
+
+/* Barra de progresso dourada no topo */
+.mh-progress-bar {
+  height: 4px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.mh-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #10B981 0%, #f4a261 100%);
+  transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mh-carousel-track {
+  display: flex;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mh-carousel-card {
+  min-width: 100%;
+  padding: 42px 32px 38px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  color: #FFFFFF;
+}
+
+.mh-quote-mark {
+  font-size: 4rem;
+  line-height: 0.7;
+  color: rgba(244, 162, 97, 0.28);
+  font-family: Georgia, serif;
+  margin-bottom: 6px;
+  user-select: none;
+}
+
+/* Foto com halo dourado */
+.mh-avatar-ring {
+  padding: 4px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f4a261 0%, #10B981 100%);
+  box-shadow: 0 0 28px rgba(244, 162, 97, 0.28);
+  margin-bottom: 18px;
+}
+
+.mh-teacher-img,
+.mh-teacher-avatar {
+  width: 118px;
+  height: 118px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  border: 3px solid #0B1F33;
+}
+
+.mh-teacher-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0F2740;
+  color: #f4a261;
+  font-size: 2rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+}
+
+.mh-teacher-name {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: #FFFFFF;
+  margin: 0 0 6px;
+  letter-spacing: -0.02em;
+}
+
+.mh-teacher-role {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #34D399;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(52, 211, 153, 0.32);
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 18px;
+}
+
+.mh-teacher-bio {
+  font-size: 1.05rem;
+  color: #E2E8F0;
+  line-height: 1.65;
+  max-width: 580px;
+  margin: 0 auto 24px;
+  font-weight: 400;
+}
+
+.mh-btn-linkedin {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  transition: all 0.2s ease;
+}
+
+.mh-btn-linkedin:hover {
+  background: #f4a261;
+  color: #071320;
+  border-color: #f4a261;
+  transform: translateY(-2px);
+}
+
+/* Controles inferiores */
+.mh-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   gap: 16px;
   margin-top: 16px;
 }
 
-.community-card {
+.mh-nav-btn {
+  background: #0B1F33;
+  color: #FFFFFF;
+  border: 1px solid rgba(244, 162, 97, 0.4);
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  font-size: 1.55rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  box-shadow: 0 6px 16px rgba(11, 31, 51, 0.16);
+}
+
+.mh-nav-btn:hover {
+  background: #f4a261;
+  color: #071320;
+  border-color: #f4a261;
+  transform: scale(1.06);
+}
+
+.mh-carousel-counter {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #0B1F33;
   background: #FFFFFF;
   border: 1px solid #CBD5E1;
-  border-left: 4px solid #0F4C81;
-  border-radius: 14px;
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  box-shadow: 0 8px 20px rgba(11, 31, 51, 0.06);
+  padding: 6px 14px;
+  border-radius: 999px;
+  min-width: 68px;
+  text-align: center;
 }
 
-.teacher-name {
-  font-size: 1.05rem;
-  font-weight: 800;
-  color: #0F172A;
-  margin: 0;
-}
-
-.teacher-role {
-  font-size: 0.75rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: #0F4C81;
-}
-
-.teacher-bio {
-  font-size: 0.9rem;
-  color: #334155;
-  line-height: 1.5;
-  margin: 4px 0 8px;
-  flex: 1;
-}
-
-.btn-linkedin {
-  align-self: flex-start;
-  display: inline-block;
-  padding: 8px 14px;
-  border-radius: 8px;
-  background: #F1F5F9;
-  color: #0F4C81;
-  font-size: 0.82rem;
-  font-weight: 700;
-  text-decoration: none;
-  border: 1px solid #CBD5E1;
-}
-
-.btn-linkedin:hover {
-  background: #0F4C81;
-  color: #FFFFFF;
-}
-
-.community-subtitle {
-  margin: 28px 0 12px;
-  font-size: 1.25rem;
-  color: #10243d;
+.mh-hint {
+  text-align: center;
+  font-size: 0.76rem;
+  color: #64748B;
+  margin-top: 8px;
 }
