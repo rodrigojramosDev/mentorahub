@@ -1,0 +1,12 @@
+{
+  "name": "mentorahub-institucional",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portal institucional estático do MentoraHub, preparado para GitHub Pages.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
