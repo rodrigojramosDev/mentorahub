@@ -1,0 +1,116 @@
+/* Visual Moderno MentoraHub — Painel de Transparência + Comunidade */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.metric-card {
+  background: linear-gradient(145deg, #0B1F33 0%, #102A43 100%);
+  border: 1px solid rgba(52, 211, 153, 0.28);
+  border-top: 4px solid #10B981;
+  border-radius: 16px;
+  padding: 24px 18px;
+  color: #FFFFFF;
+  box-shadow: 0 12px 28px rgba(11, 31, 51, 0.16);
+}
+
+.metric-number {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #34D399;
+  line-height: 1.1;
+  display: inline-block;
+}
+
+.metric-unit {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #CBD5E1;
+  margin-left: 4px;
+}
+
+.metric-label {
+  margin-top: 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #E2E8F0;
+}
+
+.audit-notice {
+  margin-top: 14px;
+  font-size: 0.82rem;
+  color: #475569;
+  text-align: center;
+}
+
+/* Grid de Cards da Comunidade (Professores e Alunos) */
+#mh-professores,
+#mh-alunos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.community-card {
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-left: 4px solid #0F4C81;
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 0 8px 20px rgba(11, 31, 51, 0.06);
+}
+
+.teacher-name {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0;
+}
+
+.teacher-role {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #0F4C81;
+}
+
+.teacher-bio {
+  font-size: 0.9rem;
+  color: #334155;
+  line-height: 1.5;
+  margin: 4px 0 8px;
+  flex: 1;
+}
+
+.btn-linkedin {
+  align-self: flex-start;
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: #F1F5F9;
+  color: #0F4C81;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid #CBD5E1;
+}
+
+.btn-linkedin:hover {
+  background: #0F4C81;
+  color: #FFFFFF;
+}
+
+.community-subtitle {
+  margin: 28px 0 12px;
+  font-size: 1.25rem;
+  color: #10243d;
+}
