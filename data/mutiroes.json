@@ -1,0 +1,27 @@
+{
+  "atualizado_em": "2026-12-30",
+  "mutiroes": [
+    {
+      "codigo": "MT-01",
+      "titulo": "Título do Mutirão",
+      "local": "Bairro, Cidade - UF",
+      "status": "em_arrecadacao",
+      "categoria": "Elétrica",
+      "meta_financeira": 1500,
+      "arrecadado": 450,
+      "meta_voluntarios": 6,
+      "voluntarios_certificados": 2,
+      "orcamento": [
+        { "item": "Materiais principais", "valor": 1050 },
+        { "item": "EPIs e ferramentas", "valor": 300 },
+        { "item": "Logística e alimentação", "valor": 150 }
+      ],
+      "cartucho_gridmaster": "eletrica",
+      "codigos_pmm": ["PF-01", "GM-EL-01", "MT-01"],
+      "pix_chave": "CHAVE_PIX_OFICIAL",
+      "materiais": ["Item 1", "Item 2"],
+      "url_checkin_pmm": "URL_FORM_CHECKIN",
+      "url_apoio_form": "URL_FORM_APOIO"
+    }
+  ]
+}
