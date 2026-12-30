@@ -14,7 +14,9 @@
   <title>MentoraHub | Técnica, ação e propósito</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="css/modulos.css">
   <script src="assets/js/main.js" defer></script>
+  <script src="js/modulos.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -32,6 +34,7 @@
         <a href="#proposito">Propósito</a>
         <a href="#programas">Programas</a>
         <a href="#transparencia">Transparência</a>
+        <a href="#comunidade">Comunidade</a>
         <a href="#oracao">Oração</a>
         <a class="nav-cta" href="#participar">Participar</a>
       </nav>
@@ -122,24 +125,37 @@
           </div>
           <span class="transparency-symbol" aria-hidden="true">◎</span>
         </div>
-        <div class="validation-panel" role="status" aria-live="polite">
-          <span class="status-indicator" aria-hidden="true"></span>
-          <div><strong>Indicadores em validação documental</strong><p>Os números anteriormente apresentados no portal não serão republicados até que sua origem, período, metodologia e comprovação sejam revisados.</p></div>
+
+        <!-- Painel Modular de Transparência (carregado de data/transparencia.json) -->
+        <div id="mh-transparencia" role="status" aria-live="polite">
+          <div class="validation-panel">
+            <span class="status-indicator" aria-hidden="true"></span>
+            <div><strong>Indicadores em validação documental</strong><p>Os números serão exibidos automaticamente assim que data/transparencia.json for carregado.</p></div>
+          </div>
         </div>
-        <p class="transparency-footnote">A publicação de indicadores será acompanhada de data de atualização, período de referência e explicação sobre como os dados foram obtidos.</p>
+
+        <p class="transparency-footnote">A publicação de indicadores é acompanhada de data de atualização, período de referência e explicação sobre como os dados foram obtidos.</p>
       </div>
     </section>
 
-    <section class="section community-section" aria-labelledby="community-title">
-      <div class="container community-layout">
-        <div>
-          <p class="eyebrow eyebrow-dark">Pessoas e comunidade</p>
-          <h2 id="community-title">Reconhecer e respeitar quem constrói.</h2>
+    <section class="section community-section" id="comunidade" aria-labelledby="community-title">
+      <div class="container">
+        <div class="community-layout">
+          <div>
+            <p class="eyebrow eyebrow-dark">Pessoas e comunidade</p>
+            <h2 id="community-title">Reconhecer e respeitar quem constrói.</h2>
+          </div>
+          <div class="community-note">
+            <p>Apenas perfis com status <strong>"ativo"</strong> (identidade, frase e autorização conferidas) em <code>data/comunidade.json</code> são exibidos abaixo.</p>
+            <span>Conteúdo modular em revisão editorial contínua.</span>
+          </div>
         </div>
-        <div class="community-note">
-          <p>Os perfis de colaboradores, apoiadores e participantes serão publicados após conferência de identidade, função, autorização de uso de imagem e depoimento e validação dos links associados.</p>
-          <span>Conteúdo em revisão editorial e de autorizações.</span>
-        </div>
+
+        <h3 class="community-subtitle">Corpo Docente e Apoiadores</h3>
+        <div id="mh-professores"></div>
+
+        <h3 class="community-subtitle">Testemunhos de Alunos</h3>
+        <div id="mh-alunos"></div>
       </div>
     </section>
 
