@@ -356,3 +356,44 @@
   transform: translateY(-2px);
   opacity: 0.95;
 }
+
+/* Polimento Técnico de Design & Acessibilidade */
+.metric-number {
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+.mh-stage:focus-visible,
+.mh-nav-btn:focus-visible,
+.mh-btn-linkedin:focus-visible,
+.mh-app-btn:focus-visible {
+  outline: 3px solid #F4A261;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .mh-carousel-card {
+    padding: 32px 18px 28px;
+  }
+  .mh-teacher-bio {
+    font-size: 0.96rem;
+  }
+  .mh-app-card {
+    padding: 22px 18px;
+  }
+  .mh-app-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mh-carousel-track,
+  .mh-progress-fill,
+  .mh-nav-btn,
+  .mh-btn-linkedin,
+  .mh-app-btn {
+    transition: none;
+  }
+}
