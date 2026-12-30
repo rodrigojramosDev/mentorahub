@@ -397,3 +397,54 @@
     transition: none;
   }
 }
+/* Harmonização com assets/css/styles.css */
+.metric-card,
+.mh-carousel-viewport,
+.mh-app-card {
+  background: radial-gradient(circle at top right, #1c3c5b 0%, var(--navy) 58%, var(--navy-deep) 100%);
+  border-color: rgba(233, 173, 88, 0.35);
+}
+
+.metric-number {
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+.audit-notice {
+  color: #aebdca;
+}
+
+.mh-app-palavra {
+  border-top-color: var(--gold);
+}
+
+.mh-app-palavra .mh-app-badge {
+  color: var(--gold-light);
+  border-color: rgba(233, 173, 88, 0.4);
+  background: rgba(233, 173, 88, 0.14);
+}
+
+.mh-app-btn-gold {
+  background: var(--gold);
+  color: var(--navy-deep);
+}
+
+.mh-nav-btn {
+  background: var(--navy);
+  border-color: rgba(233, 173, 88, 0.4);
+}
+
+.mh-nav-btn:hover,
+.mh-btn-linkedin:hover {
+  background: var(--gold);
+  color: var(--navy-deep);
+  border-color: var(--gold);
+}
+
+@media (max-width: 600px) {
+  .mh-app-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
